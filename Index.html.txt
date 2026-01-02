@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Quick Reload Service</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Quick Reload Service</h1>
+        <p>Dialog | Mobitel | Hutch | Airtel</p>
+    </header>
+
+    <section class="services">
+        <h2>Our Services</h2>
+        <ul>
+            <li>📱 Mobile Reload</li>
+            <li>📶 Data Packages</li>
+            <li>💳 Bill Payments</li>
+        </ul>
+    </section>
+
+    <section class="contact">
+        <h2>Contact Us</h2>
+        <p>📞 Phone / WhatsApp: 07X XXX XXXX</p>
+        <p>📍 Location: Your Area</p>
+    </section>
+
+    <footer>
+        <p>© 2026 Quick Reload Service</p>
+    </footer>
+
+</body>
+</html>
